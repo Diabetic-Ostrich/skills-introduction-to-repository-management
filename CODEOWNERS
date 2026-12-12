@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Diabetic-Ostrich
+/src/backend/database.py      @Diabetic-Ostrich
+/src/backend/routers/auth.py  @Diabetic-Ostrich
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Diabetic-Ostrich
